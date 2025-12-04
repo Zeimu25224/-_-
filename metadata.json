@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AIタスクマネージャー_完成のコピー",
+  "description": "A React-based task management application featuring Gemini AI for intelligent task description generation and subtask suggestions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
